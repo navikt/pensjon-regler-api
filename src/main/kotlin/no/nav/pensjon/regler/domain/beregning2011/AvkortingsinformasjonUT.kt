@@ -20,6 +20,7 @@ class AvkortingsinformasjonUT : AbstraktAvkortingsinformasjon(), Serializable {
     /**
      * Fribeløpet kan ikke overstige dette beløpet
      */
+    @Deprecated("PER-1: feltet utgår")
     var maksFribeløp = 0
 
     /**
