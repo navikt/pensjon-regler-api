@@ -35,7 +35,12 @@ class BunnfradragPeriode(
     val venteperiodeBegrunnelseEnum: VenteperiodeBegrunnelseEnum,
 
     /**
-     * Oppjustert Inntekt Etter Uførehet for perioden. Aktuell kun fom 2027.
+     * Oppjustert Inntekt Etter Uførhet for perioden.
      */
-    val oieu : Int
+    val oieu : Int,
+
+    /**
+     * Oppjustert Inntekt Før Uførhet for perioden.
+     */
+    val oifu : Int
 )
