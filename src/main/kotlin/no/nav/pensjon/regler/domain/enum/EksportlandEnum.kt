@@ -56,5 +56,6 @@ enum class EksportlandEnum {
     TUR,
     THA,
     USA,
-    UKR;
+    UKR,
+    BUE;
 }
