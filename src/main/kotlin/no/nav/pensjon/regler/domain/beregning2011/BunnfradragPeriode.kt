@@ -42,5 +42,5 @@ class BunnfradragPeriode(
     /**
      * Oppjustert Inntekt Før Uførhet for perioden.
      */
-    val oifu : Int
+    val oifu : Int = 0
 )
